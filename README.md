@@ -4,6 +4,15 @@ A beginner-friendly **Python Chatbot with a Tkinter GUI** chatbot built with Pyt
 It provides a graphical chat interface, supports fuzzy matching for user inputs, and can be extended easily.
 It uses `responses.json` for predefined answers and supports fuzzy matching.
 
+## 🧰 Technologies Used
+
+- Python
+- Tkinter (GUI Library)
+- JSON (Data Storage)
+- File Handling
+- Git (Version Control)
+- GitHub (Project Hosting)
+
 ## 🚀 Features
 
 - Graphical chat window (Tkinter)
